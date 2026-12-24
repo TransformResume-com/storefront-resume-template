@@ -10,6 +10,14 @@
 
 A one-page A4 resume for iOS, Android and Flutter developers. An "Apps shipped" section follows the summary, with each app in rose, its platform and role in grey, and the result on the right, such as stars and downloads. Experience, grouped skills, education and certifications follow. No photo, and it reads well in black and white.
 
+## Who this is for
+
+A one-page A4 resume for iOS, Android and Flutter developers.
+
+## Keywords
+
+Storefront resume template, Storefront resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
